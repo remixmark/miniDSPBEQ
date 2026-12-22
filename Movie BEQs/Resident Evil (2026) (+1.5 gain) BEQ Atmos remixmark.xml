@@ -802,58 +802,58 @@
     </para>
   </fir>
   <filter name="PEQ_1_1" addr="8280">
-    <freq>10.00</freq>
-    <q>0.93</q>
-    <boost>5.44</boost>
+    <freq>12.0</freq>
+    <q>0.8</q>
+    <boost>7.24</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.000110677721111,-1.9993979683368837,0.9992878763311361,1.9993981046432863,-0.9993984177458447,</dec>
-    <hex>0x3f8003a0,0xbfffec46,0x3f7fd155,0x3fffec47,0xbf7fd893,</hex>
+    <dec>1.0002061144365775,-1.9992025703471739,0.9989973913307332,1.9992028348324355,-0.9992032412820488,</dec>
+    <hex>0x3f8006c1,0xbfffe5df,0x3f7fbe4b,0x3fffe5e1,0xbf7fcbc9,</hex>
   </filter>
   <filter name="PEQ_1_2" addr="8285">
-    <freq>17.94</freq>
-    <q>1.91</q>
-    <boost>3.78</boost>
+    <freq>12.0</freq>
+    <q>0.8</q>
+    <boost>7.24</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.000067147602086,-1.9994473651938187,0.9993819309272356,1.9994476674753607,-0.9994487762477796,</dec>
-    <hex>0x3f800233,0xbfffede4,0x3f7fd77f,0x3fffede7,0xbf7fdbe0,</hex>
+    <dec>1.0002061144365775,-1.9992025703471739,0.9989973913307332,1.9992028348324355,-0.9992032412820488,</dec>
+    <hex>0x3f8006c1,0xbfffe5df,0x3f7fbe4b,0x3fffe5e1,0xbf7fcbc9,</hex>
   </filter>
   <filter name="PEQ_1_3" addr="8290">
-    <freq>28.13</freq>
-    <q>0.99</q>
-    <boost>9.40</boost>
+    <freq>12.0</freq>
+    <q>0.8</q>
+    <boost>7.24</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0005099106446462,-1.9985782389617557,0.9980741473226575,1.9985801625965174,-0.9985821343325421,</dec>
-    <hex>0x3f8010b5,0xbfffd169,0x3f7f81ca,0x3fffd17a,0xbf7fa314,</hex>
+    <dec>1.0002061144365775,-1.9992025703471739,0.9989973913307332,1.9992028348324355,-0.9992032412820488,</dec>
+    <hex>0x3f8006c1,0xbfffe5df,0x3f7fbe4b,0x3fffe5e1,0xbf7fcbc9,</hex>
   </filter>
   <filter name="PEQ_1_4" addr="8295">
-    <freq>26.55</freq>
-    <q>0.47</q>
-    <boost>4.52</boost>
-    <type>SL</type>
+    <freq>30.0</freq>
+    <q>0.5</q>
+    <boost>2.04</boost>
+    <type>PK</type>
     <bypass>0</bypass>
-    <dec>1.0004819665510785,-1.9967559439098654,0.9962778879458167,1.9967567371877766,-0.9967590612189842,</dec>
-    <hex>0x3f800fcb,0xbfff95b3,0x3f7f0c11,0x3fff95ba,0xbf7f2b9a,</hex>
+    <dec>1.0004614085015064,-1.9965103550213625,0.9960527951134186,1.9965103550213625,-0.996514203614925,</dec>
+    <hex>0x3f800f1f,0xbfff8da7,0x3f7efd51,0x3fff8da7,0xbf7f1b8e,</hex>
   </filter>
   <filter name="PEQ_1_5" addr="8300">
-    <freq>11.94</freq>
-    <q>1.10</q>
-    <boost>4.60</boost>
+    <freq>24.39</freq>
+    <q>1.3</q>
+    <boost>8.5</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.000094387218154,-1.9993772322509744,0.9992836406255423,1.9993773958074719,-0.9993778642871984,</dec>
-    <hex>0x3f800318,0xbfffeb98,0x3f7fd10d,0x3fffeb99,0xbf7fd73a,</hex>
+    <dec>1.0003039233067852,-1.9990361532562693,0.9987363845776388,1.9990374498380161,-0.9990390113026777,</dec>
+    <hex>0x3f8009f5,0xbfffe06b,0x3f7fad30,0x3fffe076,0xbf7fc105,</hex>
   </filter>
   <filter name="PEQ_1_6" addr="8305">
-    <freq>1000</freq>
-    <q>0.7</q>
-    <boost>0</boost>
+    <freq>39.03</freq>
+    <q>5.0</q>
+    <boost>-0.13</boost>
     <type>PK</type>
-    <bypass>1</bypass>
-    <dec>1.0,0.0,0.0,-0.0,-0.0,</dec>
-    <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
+    <bypass>0</bypass>
+    <dec>0.9999961776711056,-1.9994788700497768,0.9994892162047929,1.9994788700497768,-0.9994853938758985,</dec>
+    <hex>0x3f7fffc0,0xbfffeeec,0x3f7fde86,0x3fffeeec,0xbf7fde46,</hex>
   </filter>
   <filter name="PEQ_1_7" addr="8310">
     <freq>1000</freq>
@@ -892,58 +892,58 @@
     <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
   </filter>
   <filter name="PEQ_2_1" addr="8330">
-    <freq>10.00</freq>
-    <q>0.93</q>
-    <boost>5.44</boost>
+    <freq>12.0</freq>
+    <q>0.8</q>
+    <boost>7.24</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.000110677721111,-1.9993979683368837,0.9992878763311361,1.9993981046432863,-0.9993984177458447,</dec>
-    <hex>0x3f8003a0,0xbfffec46,0x3f7fd155,0x3fffec47,0xbf7fd893,</hex>
+    <dec>1.0002061144365775,-1.9992025703471739,0.9989973913307332,1.9992028348324355,-0.9992032412820488,</dec>
+    <hex>0x3f8006c1,0xbfffe5df,0x3f7fbe4b,0x3fffe5e1,0xbf7fcbc9,</hex>
   </filter>
   <filter name="PEQ_2_2" addr="8335">
-    <freq>17.94</freq>
-    <q>1.91</q>
-    <boost>3.78</boost>
+    <freq>12.0</freq>
+    <q>0.8</q>
+    <boost>7.24</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.000067147602086,-1.9994473651938187,0.9993819309272356,1.9994476674753607,-0.9994487762477796,</dec>
-    <hex>0x3f800233,0xbfffede4,0x3f7fd77f,0x3fffede7,0xbf7fdbe0,</hex>
+    <dec>1.0002061144365775,-1.9992025703471739,0.9989973913307332,1.9992028348324355,-0.9992032412820488,</dec>
+    <hex>0x3f8006c1,0xbfffe5df,0x3f7fbe4b,0x3fffe5e1,0xbf7fcbc9,</hex>
   </filter>
   <filter name="PEQ_2_3" addr="8340">
-    <freq>28.13</freq>
-    <q>0.99</q>
-    <boost>9.40</boost>
+    <freq>12.0</freq>
+    <q>0.8</q>
+    <boost>7.24</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0005099106446462,-1.9985782389617557,0.9980741473226575,1.9985801625965174,-0.9985821343325421,</dec>
-    <hex>0x3f8010b5,0xbfffd169,0x3f7f81ca,0x3fffd17a,0xbf7fa314,</hex>
+    <dec>1.0002061144365775,-1.9992025703471739,0.9989973913307332,1.9992028348324355,-0.9992032412820488,</dec>
+    <hex>0x3f8006c1,0xbfffe5df,0x3f7fbe4b,0x3fffe5e1,0xbf7fcbc9,</hex>
   </filter>
   <filter name="PEQ_2_4" addr="8345">
-    <freq>26.55</freq>
-    <q>0.47</q>
-    <boost>4.52</boost>
-    <type>SL</type>
+    <freq>30.0</freq>
+    <q>0.5</q>
+    <boost>2.04</boost>
+    <type>PK</type>
     <bypass>0</bypass>
-    <dec>1.0004819665510785,-1.9967559439098654,0.9962778879458167,1.9967567371877766,-0.9967590612189842,</dec>
-    <hex>0x3f800fcb,0xbfff95b3,0x3f7f0c11,0x3fff95ba,0xbf7f2b9a,</hex>
+    <dec>1.0004614085015064,-1.9965103550213625,0.9960527951134186,1.9965103550213625,-0.996514203614925,</dec>
+    <hex>0x3f800f1f,0xbfff8da7,0x3f7efd51,0x3fff8da7,0xbf7f1b8e,</hex>
   </filter>
   <filter name="PEQ_2_5" addr="8350">
-    <freq>11.94</freq>
-    <q>1.10</q>
-    <boost>4.60</boost>
+    <freq>24.39</freq>
+    <q>1.3</q>
+    <boost>8.5</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.000094387218154,-1.9993772322509744,0.9992836406255423,1.9993773958074719,-0.9993778642871984,</dec>
-    <hex>0x3f800318,0xbfffeb98,0x3f7fd10d,0x3fffeb99,0xbf7fd73a,</hex>
+    <dec>1.0003039233067852,-1.9990361532562693,0.9987363845776388,1.9990374498380161,-0.9990390113026777,</dec>
+    <hex>0x3f8009f5,0xbfffe06b,0x3f7fad30,0x3fffe076,0xbf7fc105,</hex>
   </filter>
   <filter name="PEQ_2_6" addr="8355">
-    <freq>1000</freq>
-    <q>0.7</q>
-    <boost>0</boost>
+    <freq>39.03</freq>
+    <q>5.0</q>
+    <boost>-0.13</boost>
     <type>PK</type>
-    <bypass>1</bypass>
-    <dec>1.0,0.0,0.0,-0.0,-0.0,</dec>
-    <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
+    <bypass>0</bypass>
+    <dec>0.9999961776711056,-1.9994788700497768,0.9994892162047929,1.9994788700497768,-0.9994853938758985,</dec>
+    <hex>0x3f7fffc0,0xbfffeeec,0x3f7fde86,0x3fffeeec,0xbf7fde46,</hex>
   </filter>
   <filter name="PEQ_2_7" addr="8360">
     <freq>1000</freq>
@@ -1414,36 +1414,4 @@
     <hex>3f71277f,bff1277f,3f71277f,3ff0e556,bf62d351,3f71277f,bff1277f,3f71277f,3ff0e556,bf62d351,3f797b53,bff97b53,3f797b53,3ff936e1,bf737f8b,3f797b53,bff97b53,3f797b53,3ff936e1,bf737f8b,</hex>
   </filter>
   <link />
-  <beq_metadata>
-    <beq_title>Resident Evil</beq_title>
-    <beq_alt_title />
-    <beq_sortTitle>resident evil</beq_sortTitle>
-    <beq_year>2026</beq_year>
-    <beq_spectrumURL>https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Resident%20Evil%20%282026%29%20%28%2B1.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg</beq_spectrumURL>
-    <beq_pvaURL>https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Resident%20Evil%20%282026%29%20%28%2B1.5%20gain%29%20Atmos.jpg</beq_pvaURL>
-    <beq_edition />
-    <beq_season />
-    <beq_note>Dialnorm Compensation: 4dB AI Created</beq_note>
-    <beq_warning />
-    <beq_gain>1.5</beq_gain>
-    <beq_language>English</beq_language>
-    <beq_source>Disc</beq_source>
-    <beq_overview>Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.</beq_overview>
-    <beq_rating>R</beq_rating>
-    <beq_author />
-    <beq_avs>https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65115075</beq_avs>
-    <beq_theMovieDB>1423191</beq_theMovieDB>
-    <beq_poster>/gAgWJhUSQWCgtKR8170nMkYlBda.jpg</beq_poster>
-    <beq_runtime>94</beq_runtime>
-    <beq_collection />
-    <beq_audioTypes>
-      <audioType>Atmos</audioType>
-    </beq_audioTypes>
-    <beq_genres>
-      <genre id="27">Horror</genre>
-      <genre id="878">Science Fiction</genre>
-      <genre id="12">Adventure</genre>
-    </beq_genres>
-    <beq_sourceIdentity>{"audio":{"audio_type":"TrueHD Atmos","channel_layout":"7.1","channels":8,"codec":"truehd","language":"English","profile":"dolby truehd + dolby atmos","sample_rate":48000},"audio_sha256":"","edition":"2160p","edition_basis":"filename-resolution-cue","format":1,"raw_replaygain":{"db":1.5942699909210205,"provenance":"jriver-internal-mcws-exact-key-analysis"},"resolution":"2160p","selected_audio_stream_index":1,"source_file_sha256":"4828d320547086caaac77693212ffcc7503f6c6433e4f4f94ed880ef678f7356","source_mv":{"db":1.5,"independently_measured":true,"provenance":"jriver-internal-mcws-exact-key-analysis"}}</beq_sourceIdentity>
-  </beq_metadata>
-</setting>
+<beq_metadata><beq_title>Resident Evil</beq_title><beq_alt_title /><beq_sortTitle>resident evil</beq_sortTitle><beq_year>2026</beq_year><beq_spectrumURL>https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Resident%20Evil%20%282026%29%20%28%2B1.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg</beq_spectrumURL><beq_pvaURL>https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Resident%20Evil%20%282026%29%20%28%2B1.5%20gain%29%20Atmos.jpg</beq_pvaURL><beq_edition /><beq_season /><beq_note>Dialnorm Compensation: 4dB AI Created</beq_note><beq_warning /><beq_gain>1.5</beq_gain><beq_language>English</beq_language><beq_source>Disc</beq_source><beq_overview>Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.</beq_overview><beq_rating>R</beq_rating><beq_author /><beq_avs /><beq_theMovieDB>1423191</beq_theMovieDB><beq_poster>/gAgWJhUSQWCgtKR8170nMkYlBda.jpg</beq_poster><beq_runtime>94</beq_runtime><beq_collection /><beq_audioTypes><audioType>Atmos</audioType></beq_audioTypes><beq_genres><genre id="27">Horror</genre><genre id="878">Science Fiction</genre><genre id="12">Adventure</genre></beq_genres></beq_metadata></setting>
