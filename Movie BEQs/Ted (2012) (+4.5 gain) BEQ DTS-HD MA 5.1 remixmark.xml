@@ -802,49 +802,49 @@
     </para>
   </fir>
   <filter name="PEQ_1_1" addr="8280">
-    <freq>16.61</freq>
-    <q>0.76</q>
-    <boost>12.83</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0005405199700468,-1.9990102130566771,0.998472165333906,1.99901116697713,-0.9990117313835005,</dec>
-    <hex>0x3f8011b6,0xbfffdf91,0x3f7f9bdf,0x3fffdf99,0xbf7fbf3c,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_1_2" addr="8285">
-    <freq>27.42</freq>
-    <q>1.40</q>
-    <boost>5.87</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002180450553504,-1.9989145690098213,0.9987010369731661,1.9989156775317278,-0.9989179735066104,</dec>
-    <hex>0x3f800725,0xbfffdc6f,0x3f7faadf,0x3fffdc78,0xbf7fb917,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_1_3" addr="8290">
-    <freq>39.65</freq>
-    <q>1.37</q>
-    <boost>6.52</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0003585733633966,-1.9984239095913354,0.9980751302894445,1.998426494914858,-0.9984311183293185,</dec>
-    <hex>0x3f800bc0,0xbfffcc5b,0x3f7f81da,0x3fffcc70,0xbf7f992f,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_1_4" addr="8295">
-    <freq>57.51</freq>
-    <q>0.59</q>
-    <boost>5.69</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.001049008169504,-1.9945837854322568,0.9935543828318987,1.9945884966733287,-0.9945986797603312,</dec>
-    <hex>0x3f802260,0xbfff4e85,0x3f7e5994,0x3fff4ead,0xbf7e9e05,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_1_5" addr="8300">
-    <freq>1000</freq>
-    <q>0.7</q>
-    <boost>0</boost>
+    <freq>40.50</freq>
+    <q>0.90</q>
+    <boost>0.79</boost>
     <type>PK</type>
-    <bypass>1</bypass>
-    <dec>1.0,0.0,0.0,-0.0,-0.0,</dec>
-    <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
+    <bypass>0</bypass>
+    <dec>1.0001337957821161,-1.997182636530295,0.9970558571810499,1.997182636530295,-0.9971896529631661,</dec>
+    <hex>0x3f800462,0xbfffa3ae,0x3f7f3f0d,0x3fffa3ae,0xbf7f47d2,</hex>
   </filter>
   <filter name="PEQ_1_6" addr="8305">
     <freq>1000</freq>
@@ -892,49 +892,49 @@
     <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
   </filter>
   <filter name="PEQ_2_1" addr="8330">
-    <freq>16.61</freq>
-    <q>0.76</q>
-    <boost>12.83</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0005405199700468,-1.9990102130566771,0.998472165333906,1.99901116697713,-0.9990117313835005,</dec>
-    <hex>0x3f8011b6,0xbfffdf91,0x3f7f9bdf,0x3fffdf99,0xbf7fbf3c,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_2_2" addr="8335">
-    <freq>27.42</freq>
-    <q>1.40</q>
-    <boost>5.87</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002180450553504,-1.9989145690098213,0.9987010369731661,1.9989156775317278,-0.9989179735066104,</dec>
-    <hex>0x3f800725,0xbfffdc6f,0x3f7faadf,0x3fffdc78,0xbf7fb917,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_2_3" addr="8340">
-    <freq>39.65</freq>
-    <q>1.37</q>
-    <boost>6.52</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0003585733633966,-1.9984239095913354,0.9980751302894445,1.998426494914858,-0.9984311183293185,</dec>
-    <hex>0x3f800bc0,0xbfffcc5b,0x3f7f81da,0x3fffcc70,0xbf7f992f,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_2_4" addr="8345">
-    <freq>57.51</freq>
-    <q>0.59</q>
-    <boost>5.69</boost>
+    <freq>19.86</freq>
+    <q>1.00</q>
+    <boost>3.38</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.001049008169504,-1.9945837854322568,0.9935543828318987,1.9945884966733287,-0.9945986797603312,</dec>
-    <hex>0x3f802260,0xbfff4e85,0x3f7e5994,0x3fff4ead,0xbf7e9e05,</hex>
+    <dec>1.000126743535811,-1.9988196377373464,0.9986949454568346,1.998819968357129,-0.9988213583728629,</dec>
+    <hex>0x3f800427,0xbfffd952,0x3f7faa79,0x3fffd955,0xbf7fb2c2,</hex>
   </filter>
   <filter name="PEQ_2_5" addr="8350">
-    <freq>1000</freq>
-    <q>0.7</q>
-    <boost>0</boost>
+    <freq>40.50</freq>
+    <q>0.90</q>
+    <boost>0.79</boost>
     <type>PK</type>
-    <bypass>1</bypass>
-    <dec>1.0,0.0,0.0,-0.0,-0.0,</dec>
-    <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
+    <bypass>0</bypass>
+    <dec>1.0001337957821161,-1.997182636530295,0.9970558571810499,1.997182636530295,-0.9971896529631661,</dec>
+    <hex>0x3f800462,0xbfffa3ae,0x3f7f3f0d,0x3fffa3ae,0xbf7f47d2,</hex>
   </filter>
   <filter name="PEQ_2_6" addr="8355">
     <freq>1000</freq>
